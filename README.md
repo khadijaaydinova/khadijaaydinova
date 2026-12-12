@@ -1,5 +1,4 @@
-## Hi there 👋
-
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Ren-Ayd-RL&layout=compact&langs_count=6&theme=tokyonight)
 <!--
 **khadijaaydinova/khadijaaydinova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
