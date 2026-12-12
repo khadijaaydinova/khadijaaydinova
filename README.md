@@ -13,6 +13,7 @@ Computer Science student at Özyeğin University. Focused on backend development
 * *Quick to adapt and pick up any language or stack as needed.*
 
 <br clear="both"/>
+
 ---
 
 ### Core Strengths
