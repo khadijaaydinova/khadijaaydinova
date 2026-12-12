@@ -6,12 +6,13 @@ Computer Science student at Özyeğin University. Focused on backend development
 
 ### Languages
 
+<img align="right" src="https://github-stats-extended.vercel.app/api/top-langs/?username=khadijaaydinova&layout=compact&theme=tokyonight" />
+
 * **Strong experience:** Java, Python, SQL
 * **Working knowledge:** C, C++, RISC-V Assembly
 * *Quick to adapt and pick up any language or stack as needed.*
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=khadijaaydinova&layout=compact&langs_count=6&theme=tokyonight)
-
+<br clear="both"/>
 ---
 
 ### Core Strengths
