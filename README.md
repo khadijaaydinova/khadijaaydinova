@@ -1,4 +1,33 @@
+### About
+
+Computer Science student at Özyeğin University. Focused on backend development, database design and systems programming.
+
+---
+
+### Languages
+
+* **Strong experience:** Java, Python, SQL
+* **Working knowledge:** C, C++, RISC-V Assembly
+* *Quick to adapt and pick up any language or stack as needed.*
+
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=khadijaaydinova&layout=compact&langs_count=6&theme=tokyonight)
+
+---
+
+### Core Strengths
+
+* **Backend & APIs:** Server-side logic, REST endpoints and business workflows in Java and Python.
+* **Database Architecture:** Normalized relational schemas, constraints and SQL logic in PostgreSQL.
+* **Systems & Low-Level Code:** Linux environments, file systems and POSIX system calls in C.
+
+---
+
+### Projects
+
+* **Supply Chain Management System (`supply-chain-management-system`)** - Object-oriented simulation of supply chain operations in Java.
+* **Ticket Store Backend (`ticket-store-backend`)** - Django REST Framework service for ticket checkout, promo codes, gift cards, QR/PDF tickets, and event polls.
+* **Audio Library Management System** *(coming soon)* - Multi-table relational database schema and integrity rules in PostgreSQL.
+* **Linux File Deduplication Utility** *(coming soon)* - CLI tool in C using POSIX system calls and multi-stage hashing to find duplicate files.
 <!--
 **khadijaaydinova/khadijaaydinova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
