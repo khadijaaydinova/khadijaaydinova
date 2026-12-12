@@ -10,7 +10,8 @@ Computer Science student at Özyeğin University. Focused on backend development
 
 * **Strong experience:** Java, Python, SQL
 * **Working knowledge:** C, C++, RISC-V Assembly
-* *Quick to adapt and pick up any language or stack as needed.*
+
+*Quick to adapt and pick up any language or stack as needed.*
 
 <br clear="both"/>
 
